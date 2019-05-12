@@ -1,1 +1,1 @@
-Welcome to the VacationGo wiki!
+이 위키는 'Vacation GO!'의 개발노트를 올리는 곳입니다.
