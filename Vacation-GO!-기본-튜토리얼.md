@@ -1,4 +1,4 @@
-## Vacation GO!
+## Vacation GO! (이창재)
 
 * 베타 테스팅 버전 기준입니다
 
@@ -62,7 +62,7 @@
 
 
 
-## Vacation GO! DLC 맵 즐길거리
+## Vacation GO! DLC 맵 즐길거리 (이창재)
 
 * DLC맵은 총 5개의 맵으로 구성되어 있습니다.
 
