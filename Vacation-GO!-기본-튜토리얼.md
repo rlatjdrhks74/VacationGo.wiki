@@ -34,7 +34,7 @@
 
 
 
-* 기본적인 키는 다음과 같습니다.
+* 기본적인 키는 다음과 같습니다. (키보드와 마우스 / 컨트롤러)
 
   * Jump / ViewChange / Attack / GamePause / GetBoat / UpDown / LeftRight / Turn / Lookup 총 9개의 입력을 지원합니다.
 
