@@ -36,9 +36,9 @@
 
 * 기본적인 키는 다음과 같습니다.
 
-  * Jump / ViewChange / Attack / GamePause / GetBoat / UpDown / LeftRight 총 7개의 입력을 지원합니다.
+  * Jump / ViewChange / Attack / GamePause / GetBoat / UpDown / LeftRight / Turn / Lookup 총 9개의 입력을 지원합니다.
 
-    ![](https://i.imgur.com/UBpyuR2.png)
+    ![](https://i.imgur.com/4Z3cIJI.png)
 
   * ViewChange는 다음과 같습니다.
 
